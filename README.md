@@ -1,4 +1,4 @@
-# Hybrid Machine Learning for Low Birth Weight Risk Screening in a Small, Highly Imbalanced Dataset
+# Hybrid Machine Learning for Low Birth Weight Risk Screening in a Small Highly Imbalanced Dataset
 
 Reproducibility repository containing the revised analysis code, aggregated CSV results, and publication figures
 
