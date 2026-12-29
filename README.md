@@ -48,8 +48,6 @@ bblr/
 
 ## Dataset Schema (Not Included)
 
-- **Setting:** Puskesmas Gunung Labuhan, Indonesia (2024 retrospective study), 482 distinct pregnancies, 0 missing values, 0 duplicates.
-- **Timing:** Maternal and obstetric predictors recorded at 5 months of gestation; birth weight obtained after delivery.
 - **Outcome (`Kategori`):** Low birth weight (`< 2,500 g` = `1`, 26 cases [5.39%]; `≥ 2,500 g` = `0`, 456 cases [94.61%]; imbalance ratio 17.5:1).
 - **Predictors (`V1`–`V11`):**
   - `V1`: Maternal body weight (kg)
