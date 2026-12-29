@@ -1,0 +1,14 @@
+# Raw patient/clinical datasets (excluded for privacy)
+*.xlsx
+*.xls
+data/
+raw/
+
+# Documents & temporary artifacts
+*.docx
+*.npz
+*.npy
+__pycache__/
+*.pyc
+.venv*/
+.DS_Store

@@ -1,0 +1,4 @@
+strategy,synthetic_minority_pct_mean,v8_fractional_in_lbw_pct_mean,v8_fractional_in_lbw_pct_sd,v9_fractional_in_lbw_pct_mean
+SMOTE-Tomek,94.23076923076924,7.802197802197801,1.3802040315473043,0.0
+Scaled+SMOTE-Tomek,94.23076923076924,4.230769230769232,1.3300789491110112,0.0
+SMOTENC,94.23076923076924,0.0,0.0,0.0
