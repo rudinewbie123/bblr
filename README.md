@@ -2,10 +2,6 @@
 
 Reproducibility repository containing the revised analysis code, aggregated CSV results, and publication figures
 
-> **Hybrid Machine Learning for Low Birth Weight Risk Screening in a Small Highly Imbalanced Dataset**
-
-> **Privacy Notice:** The raw clinical dataset (*n* = 482 maternal health records from Puskesmas Gunung Labuhan, Indonesia, 2024) is **intentionally excluded** from this repository to protect patient confidentiality.
-
 ---
 
 ## Repository Structure
