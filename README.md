@@ -1,10 +1,10 @@
 # Hybrid Machine Learning for Low Birth Weight Risk Screening in a Small, Highly Imbalanced Dataset
 
-Reproducibility repository containing the revised analysis code, aggregated CSV results, and publication figures supporting the Round-2 peer-review revision of:
+Reproducibility repository containing the revised analysis code, aggregated CSV results, and publication figures
 
-> **Hybrid Machine Learning for Low Birth Weight Risk Screening in a Small, Highly Imbalanced Dataset: Evaluation, Ablation, Calibration, and Interpretability**
+> **Hybrid Machine Learning for Low Birth Weight Risk Screening in a Small Highly Imbalanced Dataset**
 
-> **Privacy Notice:** The raw clinical dataset (`dataset_BBLR_Ibu_Hamil.xlsx`, *n* = 482 maternal health records from Puskesmas Gunung Labuhan, Indonesia, 2024) is **intentionally excluded** from this repository to protect patient confidentiality.
+> **Privacy Notice:** The raw clinical dataset (*n* = 482 maternal health records from Puskesmas Gunung Labuhan, Indonesia, 2024) is **intentionally excluded** from this repository to protect patient confidentiality.
 
 ---
 
